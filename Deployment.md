@@ -116,3 +116,9 @@
 ### Single Request
 
     * sudo echo "options single-request" > /etc/resolvconf/resolv.conf.d/tail && sudo resolvconf -u
+
+### Libcloud Error
+
+    * /opt/env/atmo/lib/python2.7/site-packages/libcloud/compute/drivers/openstack.py
+    Change to: networks = [{'uuid': network['network']['id']} for network in networks]
+
