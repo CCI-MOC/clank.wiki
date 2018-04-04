@@ -12,6 +12,10 @@
 
 Basically,  when there is a new upstream(Cyverse) version, we create a new branch and pull in the new upstream version and the current `giji-<upstream-version>-changes` version. 
 
+## GIJI Server
+
+Currently, the GIJI production server is running at `128.31.24.146`, the CICI project test server is running at `128.31.24.206`.
+
 ## How to Deploy GIJI
 #### We use clank to deploy GIJI. The VM you need should have:
 
