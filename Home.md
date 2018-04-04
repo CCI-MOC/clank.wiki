@@ -1,2 +1,3 @@
 ### MOC Clank Instructions
-* [[Deployment]]
+* [[FAQ]]
+* [[GIJI Developer Guide]]
