@@ -16,6 +16,10 @@ Basically,  when there is a new upstream(Cyverse) version, we create a new branc
 
 Currently, the GIJI production server is running at `128.31.24.146`, the CICI project test server is running at `128.31.24.206`.
 
+## GIJI file structure
+- giji-backend: `/opt/dev/atmosphere/`
+- giji-frontend: `/opt/dev/troposphere/`
+
 ## How to Deploy GIJI
 #### We use clank to deploy GIJI. The VM you need should have:
 
